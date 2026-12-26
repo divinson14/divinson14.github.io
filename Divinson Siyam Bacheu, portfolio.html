@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Divinson Siyam Bacheu, portfolio</title>
+<meta name="claude:search" content="Portfolio d’un étudiant en génie logiciel : projets, compétences et parcours. Page claire à accent bleu, avec deux volets : développement et sécurité.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1f6;--sheet:#fff;--ink:#14213d;--soft:#4a5672;--blue:#2447d8;--line:#cbd2e1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#101728;--sheet:#19233a;--ink:#eef1f8;--soft:#aeb9d2;--blue:#8fa6ff;--line:#33405f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#101728;--sheet:#19233a;--ink:#eef1f8;--soft:#aeb9d2;--blue:#8fa6ff;--line:#33405f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 "Source Sans 3",system-ui,sans-serif}
+main{max-width:880px;margin:auto;padding:24px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0 0 12px}
+h1{font-size:clamp(2.6rem,9vw,5rem);font-weight:800;margin-top:48px}
+h2{font-size:1.9rem;margin:64px 0 20px}
+h3{font-size:1.25rem}
+a{color:var(--blue);font-weight:600}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+p{max-width:65ch;margin:0 0 12px}
+.soft{color:var(--soft)}
+.sheet{background:var(--sheet);border:1px solid var(--line);padding:24px;margin-bottom:16px}
+.pages{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+button{font:inherit;cursor:pointer;color:var(--ink);background:var(--bg);border:1px solid var(--line)}
+.pages button{width:76px;height:100px;border-radius:2px 16px 2px 2px}
+.pages button:hover{border-color:var(--blue);text-decoration:line-through}
+#reset{padding:6px 14px}
+.row{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.row p{margin:0}
+@media(max-width:560px){.row{grid-template-columns:1fr;gap:4px}}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px}
+header{border-bottom:6px solid var(--blue);padding-bottom:24px}
+.sheet{border-left:5px solid var(--blue)}
+.duo{display:grid;grid-template-columns:1fr 1fr;background:#14213d;color:#fff;border-radius:2px 32px 2px 2px}
+.duo>div{padding:28px}
+.duo>div+div{border-left:1px solid #46557d;background:#1c2e63}
+.duo ul{margin:0;padding-left:18px}.duo li{margin-bottom:8px}
+h2 small{display:block;font:400 1rem "Source Sans 3",sans-serif;color:var(--soft);margin-top:6px}
+.courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;align-items:start}
+details{background:var(--sheet);border:1px solid var(--line);border-top:4px solid var(--blue);padding:14px 16px}
+summary{cursor:pointer;font-weight:600}
+summary span{display:block;font-weight:400;font-size:.9rem;color:var(--soft)}
+details p{margin:10px 0 0}
+@media(max-width:620px){.duo{grid-template-columns:1fr}.duo>div+div{border-left:0;border-top:1px solid #46557d}}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+.tabs button{font:800 clamp(1.15rem,5vw,1.8rem) "Bricolage Grotesque",sans-serif;padding:28px 8px;background:var(--sheet);border:2px solid var(--blue);border-radius:2px 24px 2px 2px}
+.tabs button[aria-pressed="true"]{background:#14213d;color:#fff}
+main{padding-top:16px}
+header{background:#14213d;color:#fff;border:0;border-radius:4px 56px 4px 4px;padding:40px 32px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;right:-50px;bottom:-70px;width:210px;height:210px;border:28px solid #3f5fe0;border-radius:50%;opacity:.55;pointer-events:none}
+header>*{position:relative;z-index:1}
+header h1{margin-top:0}header .soft{color:#c3cdea}header a{color:#ffd45c}
+h2::before{content:"";display:block;width:56px;height:6px;background:var(--blue);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:4px 0}
+.chips li{padding:4px 14px;border-radius:99px;font-size:.95rem;font-weight:600;border:1px solid var(--blue);background:var(--sheet);color:var(--ink)}
+.sheet,details{box-shadow:0 8px 20px -14px rgba(20,33,61,.45)}
+.sheet{border-radius:2px 24px 2px 2px;transition:transform .2s}
+.sheet:hover{transform:translateY(-3px)}
+details[open]{border-color:var(--blue)}
+#p-securite{--blue:#0b7a63}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) #p-securite{--blue:#4fd8b4}}
+:root[data-theme="dark"] #p-securite{--blue:#4fd8b4}
+@media(prefers-reduced-motion:reduce){.sheet{transition:none}.sheet:hover{transform:none}}
+.cycle{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;padding:0;list-style:none;counter-reset:e}
+.cycle li{counter-increment:e;background:var(--sheet);border:1px solid var(--line);border-top:5px solid var(--blue);padding:18px}
+.cycle li::before{content:counter(e);font:800 2rem "Bricolage Grotesque",sans-serif;color:var(--blue)}
+.cycle p{margin:0 0 8px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Divinson Siyam Bacheu</h1>
+<p>Étudiant en génie logiciel à Polytechnique Montréal. Je développe des applications full-stack et je m’intéresse à leur sécurité.</p>
+<p class="soft">Laval, Québec. Français (langue maternelle), anglais (courant).</p>
+<p><a href="mailto:divinsonsiyam@gmail.com">divinsonsiyam@gmail.com</a></p>
+</header>
+<div class="tabs" role="group" aria-label="Choisir un domaine"><button data-t="developpement" aria-pressed="true">Développement</button><button data-t="securite" aria-pressed="false">Sécurité</button></div>
+<section id="p-developpement"><h2 id="cycle">Conception et cycle de vie<small>De l’analyse des besoins à l’évolution du logiciel, en équipe Agile.</small></h2><ol class="cycle"><li><h3>Exigences</h3><p>Recueillir et analyser les besoins, rédiger un SRS.</p><p class="soft">LOG2420, LOG3900</p></li><li><h3>Conception</h3><p>UML, architecture en couches, patrons de conception, protocole de communication.</p><p class="soft">LOG2400, LOG3900</p></li><li><h3>Implémentation</h3><p>Développement web, mobile et bureau avec révision de code.</p><p class="soft">LOG2995, LOG3900</p></li><li><h3>Tests et validation</h3><p>Plan de test, tests unitaires et d’intégration, rapport de résultats.</p><p class="soft">LOG2440, LOG3900</p></li><li><h3>Déploiement</h3><p>Pipelines CI/CD et déploiement sur AWS.</p><p class="soft">Projet web multijoueur</p></li><li><h3>Maintenance et évolution</h3><p>Faire évoluer un système existant et gérer les changements.</p><p class="soft">LOG3000, LOG3900</p></li></ol><h2>Projets</h2><article class="sheet">
+<h3>Outil PDF multiplateforme</h3>
+<p>Une application pour Linux, Windows et Android qui fusionne des fichiers PDF et supprime une page.</p><ul class="chips"><li>Flutter</li><li>C++</li><li>Linux</li><li>Windows</li><li>Android</li></ul>
+</article><article class="sheet">
+<h3>Application d’authentification sécurisée</h3>
+<p>Une application mobile qui protège les comptes avec l’authentification multifacteur et renouvelle automatiquement les jetons, pour limiter le risque lié à un jeton volé.</p><ul class="chips"><li>Flutter</li><li>NestJS</li><li>PostgreSQL</li><li>Redis</li><li>Brevo</li><li>MFA</li><li>Rotation des jetons</li></ul>
+<p class="soft">Depuis 2026, en cours de développement.</p>
+</article><article class="sheet">
+<h3>Délices de Tata</h3>
+<p>Un site web de vente de desserts et de repas, avec une interface React et un serveur Node.js qui conserve les données dans MongoDB.</p><ul class="chips"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>API REST</li></ul>
+<p class="soft">Projet personnel, depuis 2025.</p>
+</article><article class="sheet">
+<h3>Évolution du jeu multijoueur (LOG3900)</h3>
+<p>Le jeu web multijoueur passe à deux nouvelles plateformes, Windows et Android. En équipe, nous avons fait évoluer un système existant et documenté tout le parcours, des exigences jusqu’aux résultats des tests : SRS, architecture logicielle, protocole de communication, plan de test et rapport de résultats.</p><ul class="chips"><li>Flutter</li><li>Electron</li><li>Angular</li><li>NestJS</li><li>WebSockets</li><li>Windows</li><li>Android</li><li>SRS</li><li>Architecture</li><li>Protocole de communication</li><li>Plan de test</li></ul>
+<p class="soft">Projet scolaire, automne 2026.</p>
+</article>
+<article class="sheet">
+<h3>Interface web multijoueur</h3>
+<p>Un jeu multijoueur en temps réel développé en équipe Agile, avec tests automatisés et pipelines CI/CD pour le déploiement sur AWS.</p><ul class="chips"><li>Angular</li><li>Angular Material</li><li>RxJS</li><li>SCSS</li><li>NestJS</li><li>WebSockets</li><li>Jasmine</li><li>Karma</li><li>CI/CD</li><li>AWS</li><li>GitLab</li><li>Scrum</li></ul>
+<p class="soft">Projet scolaire, hiver 2026.</p>
+</article><article class="sheet">
+<h3>Robot suiveur de ligne</h3>
+<p>Un robot autonome qui suit un parcours et adapte son comportement selon les conditions rencontrées. Programmation bas niveau du microcontrôleur et documentation des choix de conception.</p><ul class="chips"><li>C++</li><li>ATmega324</li><li>Registres</li><li>Système embarqué</li><li>Rapports techniques</li></ul>
+<p class="soft">Projet scolaire, hiver 2025.</p>
+</article><h2>Compétences</h2><div class="row"><h3>Langages</h3><ul class="chips"><li>Python</li><li>C++</li><li>C#</li><li>C</li><li>Java</li><li>JavaScript</li><li>TypeScript</li></ul></div><div class="row"><h3>Interfaces</h3><ul class="chips"><li>React</li><li>Next.js</li><li>Angular</li><li>Vue.js</li><li>RxJS</li><li>SCSS</li><li>HTML/CSS</li><li>Flutter</li></ul></div><div class="row"><h3>Serveur</h3><ul class="chips"><li>Node.js</li><li>Express</li><li>NestJS</li><li>API REST</li><li>Django</li></ul></div><div class="row"><h3>Données</h3><ul class="chips"><li>PostgreSQL</li><li>MongoDB</li><li>DynamoDB</li><li>SQL</li></ul></div><div class="row"><h3>Nuage et outils</h3><ul class="chips"><li>AWS (Lambda, S3, Bedrock)</li><li>Git</li><li>GitHub</li><li>GitLab</li><li>CI/CD</li><li>Linux</li><li>Windows</li></ul></div><h2>Cours réussis<small>Ouvrez un cours pour voir les compétences, d’après les descriptions de Polytechnique.</small></h2><div class="courses"><details><summary>Évolution d’un logiciel<span>LOG3900</span></summary><p>Maintenir et faire évoluer un système en équipe, en intégrant exigences, conception, réseaux, validation et tests.</p><ul class="chips"><li>Évolution logicielle</li><li>Maintenance</li><li>Exigences</li><li>Validation et tests</li><li>Travail d’équipe</li></ul></details><details><summary>Processus du génie logiciel<span>LOG3000</span></summary><p>Cycle de vie, requis, conception, tests, gestion des configurations, des changements, des projets et des équipes.</p><ul class="chips"><li>Cycle de vie du logiciel</li><li>Gestion des exigences</li><li>Gestion des configurations</li><li>Gestion des changements</li><li>Gestion de projet</li><li>Amélioration des processus</li></ul></details><details><summary>Communication écrite et orale<span>LOG3005</span></summary><p>Rédiger et présenter efficacement selon les conventions de la discipline.</p><ul class="chips"><li>Rédaction technique</li><li>Présentation orale</li></ul></details><details><summary>Économique de l’ingénieur<span>SSH3201</span></summary><p>Estimation des coûts, évaluation de projets (VAN, TRI), analyse du risque et prise de décision.</p><ul class="chips"><li>Estimation des coûts</li><li>Évaluation de projets</li><li>VAN et TRI</li><li>Analyse du risque</li><li>Prise de décision</li></ul></details><details><summary>Éthique appliquée<span>SSH3501D</span></summary><p>Déontologie, lois de la profession et prise de décision éthique sur des cas concrets.</p><ul class="chips"><li>Déontologie</li><li>Raisonnement éthique</li><li>Études de cas</li></ul></details><details><summary>Projet d’application web<span>LOG2995</span></summary><p>Concevoir et tester une application web en équipe : services web, intégration continue, révision de code, approche agile.</p><ul class="chips"><li>Conception web</li><li>Services web</li><li>Intégration continue</li><li>Révision de code</li><li>Tests</li><li>Agile</li></ul></details><details><summary>Applications web<span>LOG2440</span></summary><p>Client et serveur, HTTP, HTML et CSS, tests unitaires, d’intégration et d’acceptation.</p><ul class="chips"><li>Client-serveur</li><li>HTTP</li><li>HTML et CSS</li><li>Tests unitaires</li><li>Tests d’intégration</li><li>Tests d’acceptation</li></ul></details><details><summary>Interfaces utilisateurs<span>LOG2420</span></summary><p>Besoins des utilisateurs, ergonomie, tests utilisateurs et évaluation heuristique.</p><ul class="chips"><li>Analyse des besoins</li><li>Conception centrée utilisateur</li><li>Ergonomie</li><li>Tests utilisateurs</li><li>Évaluation heuristique</li></ul></details><details><summary>Analyse et conception<span>LOG2400</span></summary><p>Modélisation orientée objet, architecture en couches et patrons de conception.</p><ul class="chips"><li>UML</li><li>Conception orientée objet</li><li>Patrons de conception</li><li>Architecture en couches</li></ul></details><details><summary>Langages et compilateurs<span>LOG3210</span></summary><p>Analyse syntaxique, analyse statique et dynamique de programmes, tests à boîte blanche.</p><ul class="chips"><li>Analyse syntaxique</li><li>Analyse statique</li><li>Analyse dynamique</li><li>Tests à boîte blanche</li><li>Analyse d’impact</li></ul></details><details><summary>Bases de données<span>INF3710</span></summary><p>Modèle entité-association, SQL, transactions, normalisation et indexation.</p><ul class="chips"><li>Modèle entité-association</li><li>Modèle relationnel</li><li>SQL</li><li>Transactions</li><li>Normalisation</li><li>Indexation</li></ul></details><details><summary>Réseaux informatiques<span>INF3405</span></summary><p>TCP/IP, routage, Ethernet, réseaux sans fil et qualité de service.</p><ul class="chips"><li>TCP/IP</li><li>Adressage et routage</li><li>Ethernet et Wi-Fi</li><li>Contrôle d’erreurs et de congestion</li><li>Qualité de service</li></ul></details><details><summary>Systèmes d’exploitation<span>INF2610</span></summary><p>Processus, threads, synchronisation, interblocage et gestion de la mémoire.</p><ul class="chips"><li>Processus et threads</li><li>Synchronisation</li><li>Ordonnancement</li><li>Interblocage</li><li>Gestion de la mémoire</li></ul></details><details><summary>Structures de données et algorithmes<span>INF2010</span></summary><p>Listes, arbres, graphes, tri et recherche.</p><ul class="chips"><li>Listes, piles et files</li><li>Arbres</li><li>Graphes</li><li>Tri</li><li>Recherche</li></ul></details><details><summary>Orienté objet avancé<span>INF1015</span></summary><p>C++, héritage, polymorphisme, généricité, exceptions et pointeurs intelligents.</p><ul class="chips"><li>C++</li><li>Héritage et polymorphisme</li><li>Généricité</li><li>Exceptions</li><li>Pointeurs intelligents</li></ul></details><details><summary>Architecture des micro-ordinateurs<span>INF1600</span></summary><p>Mémoire, interruptions, pipeline et programmation en assembleur.</p><ul class="chips"><li>Assembleur</li><li>Interruptions</li><li>Hiérarchie de mémoire</li><li>Pipeline</li></ul></details><details><summary>Système embarqué<span>INF1900</span></summary><p>Système matériel et logiciel à microcontrôleur, gestion de configuration, inspections de code et tests.</p><ul class="chips"><li>Microcontrôleur</li><li>Intégration matériel-logiciel</li><li>Gestion de configuration</li><li>Inspection de code</li></ul></details><details><summary>Structures discrètes<span>LOG1810</span></summary><p>Logique, preuves, graphes, automates et arithmétique appliquée à la cryptographie.</p><ul class="chips"><li>Logique</li><li>Preuves</li><li>Théorie des graphes</li><li>Automates</li><li>Cryptographie (bases)</li></ul></details><details><summary>Probabilités et statistique<span>MTH2304</span></summary><p>Lois de probabilité, estimation, tests d’hypothèses et régression.</p><ul class="chips"><li>Probabilités</li><li>Estimation</li><li>Tests d’hypothèses</li><li>Régression linéaire</li></ul></details></div></section>
+<section id="p-securite" hidden><h2>Projet</h2><article class="sheet">
+<h3>Application d’authentification sécurisée</h3>
+<p>Une application mobile qui protège les comptes avec l’authentification multifacteur et renouvelle automatiquement les jetons, pour limiter le risque lié à un jeton volé.</p><ul class="chips"><li>Flutter</li><li>NestJS</li><li>PostgreSQL</li><li>Redis</li><li>Brevo</li><li>MFA</li><li>Rotation des jetons</li></ul>
+<p class="soft">Depuis 2026, en cours de développement.</p>
+</article><h2>Compétences</h2><div class="row"><h3>Authentification</h3><p>Authentification multifacteur, rotation automatique des jetons, contrôle d’accès.</p></div><div class="row"><h3>Cryptographie</h3><p>Chiffrement à clé privée et publique, hachage, signatures numériques, gestion des clés.</p></div><div class="row"><h3>Risques et menaces</h3><p>Analyse du risque, vulnérabilités logicielles, logiciels malveillants et contre-mesures.</p></div><div class="row"><h3>Réseau</h3><ul class="chips"><li>DNS</li><li>ARP</li></ul></div><div class="row"><h3>Mots de passe</h3><ul class="chips"><li>John the Ripper</li><li>Hydra</li><li>Hashcat</li></ul></div><div class="row"><h3>Tests d’intrusion</h3><ul class="chips"><li>Metasploit</li></ul></div><div class="row"><h3>Systèmes</h3><ul class="chips"><li>Windows Active Directory</li><li>Journaux Linux (logs)</li></ul></div><div class="row"><h3>Pratique</h3><p>TryHackMe : sécurité réseau et vulnérabilités des applications web.</p></div><h2>Cours liés</h2><div class="courses"><details><summary>Cybersécurité<span>INF8085</span></summary><p>Analyse du risque, chiffrement à clé privée et publique, hachage, signatures, infrastructures à clés publiques, sécurité des logiciels et des systèmes, logiciels malveillants, authentification et contrôle d’accès.</p><ul class="chips"><li>Analyse du risque</li><li>Cryptographie</li><li>Signatures numériques</li><li>Gestion des clés</li><li>Sécurité logicielle</li><li>Contrôle d’accès</li></ul></details><details><summary>Réseaux informatiques<span>INF3405</span></summary><p>TCP/IP, routage, Ethernet, réseaux sans fil et qualité de service.</p><ul class="chips"><li>TCP/IP</li><li>Adressage et routage</li><li>Ethernet et Wi-Fi</li><li>Contrôle d’erreurs et de congestion</li><li>Qualité de service</li></ul></details><details><summary>Systèmes d’exploitation<span>INF2610</span></summary><p>Processus, threads, synchronisation, interblocage et gestion de la mémoire.</p><ul class="chips"><li>Processus et threads</li><li>Synchronisation</li><li>Ordonnancement</li><li>Interblocage</li><li>Gestion de la mémoire</li></ul></details><details><summary>Structures discrètes<span>LOG1810</span></summary><p>Logique, preuves, graphes, automates et arithmétique appliquée à la cryptographie.</p><ul class="chips"><li>Logique</li><li>Preuves</li><li>Théorie des graphes</li><li>Automates</li><li>Cryptographie (bases)</li></ul></details></div></section>
+<h2>Parcours</h2>
+<div class="row"><h3>Formation</h3><p>Baccalauréat en génie logiciel, Polytechnique Montréal.</p></div>
+<div class="row"><h3>Automne 2026</h3><p>Répétiteur pour le cours LOG2440 (développement d’applications web).</p></div>
+<div class="row"><h3>Novembre 2026</h3><p>Datathon PolyFinances : défi d’analyse de données de 36 heures en équipe de 4.</p></div>
+</main>
+<script>
+const tabs=document.querySelectorAll('.tabs button');
+function show(id){tabs.forEach(b=>{const on=b.dataset.t===id;b.setAttribute('aria-pressed',on);document.getElementById('p-'+b.dataset.t).hidden=!on})}
+tabs.forEach(b=>b.onclick=()=>{show(b.dataset.t);history.replaceState(null,'','#'+b.dataset.t)});
+const fromHash=()=>show(location.hash==='#securite'?'securite':'developpement');
+addEventListener('hashchange',fromHash);fromHash();
+</script>
+</body>
+</html>
